@@ -17,11 +17,15 @@ def check_password(password):
     else:
         return "Weak"
     
+
+print("\n" + "=" * 50)
+print("      🔐 PASSWORD STRENGTH CHECKER")
+print("=" * 50 + "\n")
+
 password = input("Enter your password: ") 
 
 strength = check_password(password)
 
 print(f"Your password is {strength}")
     
-
 
